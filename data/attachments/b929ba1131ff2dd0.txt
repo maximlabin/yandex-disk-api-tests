@@ -1,0 +1,4 @@
+PUT https://uploader46ndacma.disk.yandex.net/upload-target/20261128T181955.991.utd.7tgjw69dll0jkd6r0xz8vfn0f-k46ndacma.3264357
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

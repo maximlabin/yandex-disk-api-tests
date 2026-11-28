@@ -1,0 +1,4 @@
+PUT https://uploader92jadnio.disk.yandex.net/upload-target/20261128T182109.307.utd.doev8goyq57hi4ylh1vif9fbs-k92jadnio.3244784
+Authorization: OAuth ****
+
+<binary body, 256 bytes>
