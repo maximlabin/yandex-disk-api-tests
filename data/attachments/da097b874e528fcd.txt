@@ -1,0 +1,4 @@
+PUT https://uploader72flnklm.disk.yandex.net/upload-target/20261129T182212.697.utd.82ya6k2jcuenasjbjr3vt8r6i-k72flnklm.3564880
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

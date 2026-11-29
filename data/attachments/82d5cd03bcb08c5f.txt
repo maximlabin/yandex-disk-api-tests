@@ -1,0 +1,4 @@
+PUT https://uploader655jegpom.disk.yandex.net/upload-target/20261129T182036.937.utd.y9qwqp9f38j1t219k4od5jum-k655jegpom.3605242
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

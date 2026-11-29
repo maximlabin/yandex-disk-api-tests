@@ -1,0 +1,4 @@
+PUT https://uploader87opnfln.disk.yandex.net/upload-target/20261129T182333.728.utd.ccypoe58tlru39b51dq0byhcr-k87opnfln.3589110
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>

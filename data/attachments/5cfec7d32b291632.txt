@@ -1,4 +1,0 @@
-PUT https://uploader885bmcgan.disk.yandex.net/upload-target/20261128T182057.596.utd.2d268ccramqe4pey1wyuqp78x-k885bmcgan.3238401
-Authorization: OAuth ****
-
-<binary body, 512 bytes>

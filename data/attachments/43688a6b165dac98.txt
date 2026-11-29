@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader98lenioo.disk.yandex.net:443/upload-target/20261129T182331.642.utd.3ogd23m1kxji2fayc9bh7t596-k98lenioo.3541406","templated":false,"operation_id":"f0309ded3ab2a2b618ecacbc77b5df560dd835dc6391169cc9ed389eef377f82"}

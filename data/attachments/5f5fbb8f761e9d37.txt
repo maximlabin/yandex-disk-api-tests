@@ -1,0 +1,4 @@
+PUT https://uploader569hakmlk.disk.yandex.net/upload-target/20261129T182133.569.utd.6vavq6jdqytjzywhnab2a2jyz-k569hakmlk.3556923
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

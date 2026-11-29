@@ -1,4 +1,0 @@
-PUT https://uploader355licmod.disk.yandex.net/upload-target/20261128T182035.502.utd.4e090xxunfa344k1d6i36h9iv-k355licmod.3249368
-Authorization: OAuth ****
-
-<binary body, 4096 bytes>

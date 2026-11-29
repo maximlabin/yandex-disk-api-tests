@@ -1,4 +1,0 @@
-PUT https://uploader50pnbcpl.disk.yandex.net/upload-target/20261128T182007.828.utd.6ah0gklbqr1kuyyyme40iolki-k50pnbcpl.3239427
-Authorization: OAuth ****
-
-<binary body, 2048 bytes>

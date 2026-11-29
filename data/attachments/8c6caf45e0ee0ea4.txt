@@ -1,4 +1,0 @@
-PUT https://uploader912gainle.disk.yandex.net/upload-target/20261128T181910.644.utd.4w7gwaq7eu7rsuac9jurwjtbv-k912gainle.3271034
-Authorization: OAuth ****
-
-<binary body, 128 bytes>
