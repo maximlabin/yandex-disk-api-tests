@@ -1,4 +1,0 @@
-PUT https://uploader183hdamed.disk.yandex.net/upload-target/20261129T182203.642.utd.9k6muz4po9z3x5m4f4gvur4vn-k183hdamed.3594484
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

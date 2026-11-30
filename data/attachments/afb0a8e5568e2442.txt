@@ -1,4 +1,0 @@
-PUT https://uploader12hojipo.disk.yandex.net/upload-target/20261129T182222.160.utd.5ifv84gpxrrjxfost68tizrge-k12hojipo.3632108
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

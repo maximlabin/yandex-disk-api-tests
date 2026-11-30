@@ -1,0 +1,4 @@
+PUT https://uploader96lldggn.disk.yandex.net/upload-target/20261130T215130.158.utd.1abajlb68uw7vh5c81aqa7n0z-k96lldggn.117346
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

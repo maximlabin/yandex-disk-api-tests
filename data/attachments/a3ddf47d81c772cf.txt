@@ -1,4 +1,0 @@
-PUT https://uploader98lenioo.disk.yandex.net/upload-target/20261129T182331.642.utd.3ogd23m1kxji2fayc9bh7t596-k98lenioo.3541406
-Authorization: OAuth ****
-
-<binary body, 512 bytes>

@@ -1,4 +1,0 @@
-PUT https://uploader48gfjohn.disk.yandex.net/upload-target/20261129T182015.677.utd.ccan8xckz45sdgqj086mbalaz-k48gfjohn.3593596
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

@@ -1,0 +1,4 @@
+PUT https://uploader70hfaald.disk.yandex.net/upload-target/20261130T214958.361.utd.a9zejzeeqtq4svxc6qea3pdgx-k70hfaald.11920
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

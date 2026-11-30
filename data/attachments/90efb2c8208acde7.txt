@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader811mbaeji.disk.yandex.net:443/upload-target/20261130T214931.821.utd.5m1na6ccwh55z3v3yl5r4w5v-k811mbaeji.3520","templated":false,"operation_id":"4e8f4a54a86430b0c2932a85872e0af36ce00e0e4e2f60368e3de0cdbd4324c8"}

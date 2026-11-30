@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader12hojipo.disk.yandex.net:443/upload-target/20261129T182222.160.utd.5ifv84gpxrrjxfost68tizrge-k12hojipo.3632108","templated":false,"operation_id":"9992a7b91f4e5f778a64f952ae68360e7ec89e053d4343cf882a8ceee0b03e4a"}

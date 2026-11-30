@@ -1,0 +1,4 @@
+PUT https://uploader64pnhcpa.disk.yandex.net/upload-target/20261130T214955.722.utd.1dddlrpobdy6yjds36bww7h3t-k64pnhcpa.33189
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

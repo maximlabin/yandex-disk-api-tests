@@ -1,0 +1,4 @@
+PUT https://uploader811mbaeji.disk.yandex.net/upload-target/20261130T214931.821.utd.5m1na6ccwh55z3v3yl5r4w5v-k811mbaeji.3520
+Authorization: OAuth ****
+
+<binary body, 64 bytes>
