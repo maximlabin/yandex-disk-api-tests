@@ -1,4 +1,0 @@
-PUT https://uploader111eagcin.disk.yandex.net/upload-target/20261130T215206.322.utd.ls3g584qzwss0nnvorlranwx-k111eagcin.46440
-Authorization: OAuth ****
-
-<binary body, 4096 bytes>

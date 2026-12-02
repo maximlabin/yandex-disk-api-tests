@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader878hcmapo.disk.yandex.net:443/upload-target/20261130T215233.666.utd.aythva4977l06vgg381963a1g-k878hcmapo.443","templated":false,"operation_id":"ad9aec45e4e7252c8072ec674fd6ca0b0f4cd7a12e3e73ed58ef2b4cac5be946"}

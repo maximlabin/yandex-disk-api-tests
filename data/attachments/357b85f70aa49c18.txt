@@ -1,0 +1,4 @@
+PUT https://uploader53gpfkje.disk.yandex.net/upload-target/20261202T044947.007.utd.2u9nve2njhe3rzv2eeqfyxaem-k53gpfkje.510383
+Authorization: OAuth ****
+
+<binary body, 4096 bytes>

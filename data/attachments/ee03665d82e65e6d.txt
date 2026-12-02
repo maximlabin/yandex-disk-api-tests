@@ -1,0 +1,4 @@
+PUT https://uploader68plbcee.disk.yandex.net/upload-target/20261202T044855.327.utd.6xg9to9qpye3rawbnpzo2ezfj-k68plbcee.500068
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

@@ -1,4 +1,0 @@
-PUT https://uploader71pabcpm.disk.yandex.net/upload-target/20261130T215118.742.utd.8o6ocl575xtk5ybu6o1r9xl6q-k71pabcpm.31712
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

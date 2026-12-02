@@ -1,0 +1,4 @@
+PUT https://uploader81oakkic.disk.yandex.net/upload-target/20261202T044924.952.utd.1bdwycik7ue2pcsuhvh3uuu1u-k81oakkic.490244
+Authorization: OAuth ****
+
+<binary body, 2048 bytes>

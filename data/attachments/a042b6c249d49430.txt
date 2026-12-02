@@ -1,0 +1,4 @@
+PUT https://uploader803fiicgp.disk.yandex.net/upload-target/20261202T044739.506.utd.1pb5va81thi8skuozfytf94kz-k803fiicgp.502265
+Authorization: OAuth ****
+
+<binary body, 64 bytes>
