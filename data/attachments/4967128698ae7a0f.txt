@@ -1,0 +1,4 @@
+PUT https://uploader10jhoaim.disk.yandex.net/upload-target/20261203T094457.498.utd.1g4frvij8m346if1oid0qxspw-k10jhoaim.976103
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

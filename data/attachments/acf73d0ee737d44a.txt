@@ -1,0 +1,4 @@
+PUT https://uploader310pecabk.disk.yandex.net/upload-target/20261203T094613.921.utd.5rkrbujbdcrywlbelxvj6zo6h-k310pecabk.978126
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader111eagcin.disk.yandex.net:443/upload-target/20261202T044954.960.utd.1vi880l92gefd2st93h6zptyn-k111eagcin.520883","templated":false,"operation_id":"4c87f379dd9ef86a3f424d49ce140066253cf00549efb621e6651663d02168c9"}

@@ -1,4 +1,0 @@
-PUT https://uploader50iagjmb.disk.yandex.net/upload-target/20261202T044757.125.utd.cq5mi62cw25tqqg40o6ivs4b6-k50iagjmb.502009
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

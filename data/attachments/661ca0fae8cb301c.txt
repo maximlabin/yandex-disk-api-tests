@@ -1,4 +1,0 @@
-PUT https://uploader15maklig.disk.yandex.net/upload-target/20261202T044913.594.utd.dlvibc1kfz3vuyktlz5wm9ozx-k15maklig.528190
-Authorization: OAuth ****
-
-<binary body, 128 bytes>
