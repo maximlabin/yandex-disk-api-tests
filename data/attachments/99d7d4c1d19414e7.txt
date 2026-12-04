@@ -1,4 +1,0 @@
-PUT https://uploader791jajahn.disk.yandex.net/upload-target/20261203T094442.065.utd.222s59w7dt96elhbvrxg6zrfb-k791jajahn.949571
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploaderstandalone0176fcjjmg.disk.yandex.net:443/upload-target/20261204T173508.373.utd.c8zb34qnqdg7gczpr7meijzfr-kstandalone0176fcjjmg.1609861","templated":false,"operation_id":"96f3690c67fc17bb8cc7171fbc4e6d5d66d0540f843de0229ea4a0c59dc59e39"}

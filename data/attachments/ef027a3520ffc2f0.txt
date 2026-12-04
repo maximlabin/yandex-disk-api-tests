@@ -1,0 +1,4 @@
+PUT https://uploader148ecidoh.disk.yandex.net/upload-target/20261204T173357.794.utd.93r6q5qq2lrkti61wtq9fc55d-k148ecidoh.1593447
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

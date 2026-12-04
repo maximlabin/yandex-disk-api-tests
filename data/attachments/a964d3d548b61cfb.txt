@@ -1,4 +1,0 @@
-PUT https://uploader41ngdfbo.disk.yandex.net/upload-target/20261203T094338.519.utd.7j2lzt3b4l3nd9wtm6orqw280-k41ngdfbo.969112
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

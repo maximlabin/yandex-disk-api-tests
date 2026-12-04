@@ -1,0 +1,4 @@
+PUT https://uploader358onogeb.disk.yandex.net/upload-target/20261204T173459.805.utd.c7dfd14cht20hyph4m4khd5k-k358onogeb.1537848
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

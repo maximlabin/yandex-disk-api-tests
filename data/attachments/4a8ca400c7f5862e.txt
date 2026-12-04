@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader46ndacma.disk.yandex.net:443/upload-target/20261204T173612.703.utd.62ujh6w88p8jpbs3uubzo62h9-k46ndacma.1547815","templated":false,"operation_id":"3708a5c7b15be78fc10f4cb31dd8d4d8ebd7ce02494d6a0806b40076518ad79c"}

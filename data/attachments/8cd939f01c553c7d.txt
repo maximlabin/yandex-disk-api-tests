@@ -1,4 +1,0 @@
-PUT https://uploader22oabiik.disk.yandex.net/upload-target/20261203T094605.731.utd.2rcg54qqtxsnrm7vf1jyied1k-k22oabiik.970541
-Authorization: OAuth ****
-
-<binary body, 512 bytes>

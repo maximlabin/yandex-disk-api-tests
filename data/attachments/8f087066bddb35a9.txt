@@ -1,4 +1,0 @@
-PUT https://uploader47dmpojh.disk.yandex.net/upload-target/20261203T094514.604.utd.3wz1z45s49q5rrc3o4t1evdml-k47dmpojh.294081
-Authorization: OAuth ****
-
-<binary body, 128 bytes>
