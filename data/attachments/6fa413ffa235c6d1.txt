@@ -1,4 +1,0 @@
-PUT https://uploader606oafmco.disk.yandex.net/upload-target/20261204T173524.744.utd.b30igxf31fssk7ag03bp0g0rq-k606oafmco.1526379
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

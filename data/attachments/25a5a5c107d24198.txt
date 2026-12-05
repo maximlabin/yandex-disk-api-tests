@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader358onogeb.disk.yandex.net:443/upload-target/20261204T173459.805.utd.c7dfd14cht20hyph4m4khd5k-k358onogeb.1537848","templated":false,"operation_id":"0be809922b10d85c091ec369823eb0bd7dd9119ad941ab1dc5f79fc4b92e8703"}

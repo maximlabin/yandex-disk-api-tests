@@ -1,0 +1,4 @@
+PUT https://uploader89hocilm.disk.yandex.net/upload-target/20261205T182643.780.utd.2ind42t02sxxl6c75nwjmzshe-k89hocilm.1867383
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

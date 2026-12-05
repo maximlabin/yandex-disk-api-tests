@@ -1,4 +1,0 @@
-PUT https://uploaderstandalone0176fcjjmg.disk.yandex.net/upload-target/20261204T173508.373.utd.c8zb34qnqdg7gczpr7meijzfr-kstandalone0176fcjjmg.1609861
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

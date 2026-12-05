@@ -1,4 +1,0 @@
-PUT https://uploader737lgmmbm.disk.yandex.net/upload-target/20261204T173425.298.utd.2n914ge81b82a1df43zm5i2ou-k737lgmmbm.1529376
-Authorization: OAuth ****
-
-<binary body, 256 bytes>

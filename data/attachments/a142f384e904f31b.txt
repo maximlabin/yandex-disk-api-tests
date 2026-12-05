@@ -1,4 +1,0 @@
-PUT https://uploader31lpjabo.disk.yandex.net/upload-target/20261204T173614.506.utd.20ghuxnrdd4c3ncuass2qu9o6-k31lpjabo.1539667
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

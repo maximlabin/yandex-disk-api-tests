@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader580ldbfoc.disk.yandex.net:443/upload-target/20261205T182636.950.utd.3fwdwe6uyyw237im6jaffc730-k580ldbfoc.1912302","templated":false,"operation_id":"2da09a18aae1c9ac0ffc9ae7c1728b00e6a0450fbe1acb4fbb346c7eee153a12"}
