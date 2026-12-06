@@ -1,4 +1,0 @@
-PUT https://uploader52ckjano.disk.yandex.net/upload-target/20261205T182730.684.utd.2e771juir87o0sz21a30c5kmk-k52ckjano.1913766
-Authorization: OAuth ****
-
-<binary body, 4096 bytes>

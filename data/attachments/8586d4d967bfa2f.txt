@@ -1,0 +1,4 @@
+PUT https://uploader828ciiabb.disk.yandex.net/upload-target/20261206T182906.861.utd.dvnw79vikfstufiwews3g516d-k828ciiabb.2222040
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

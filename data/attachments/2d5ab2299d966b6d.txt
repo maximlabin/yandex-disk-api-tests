@@ -1,0 +1,4 @@
+PUT https://uploader35ddfiec.disk.yandex.net/upload-target/20261206T182800.375.utd.18e9xxjkn6kobt0j5ci1zmt7g-k35ddfiec.2247761
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

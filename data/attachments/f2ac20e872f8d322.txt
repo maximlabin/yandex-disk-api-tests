@@ -1,4 +1,0 @@
-PUT https://uploader291gablnk.disk.yandex.net/upload-target/20261205T182800.054.utd.4k9lggnbub7bfz90opqm5heo5-k291gablnk.1913735
-Authorization: OAuth ****
-
-<binary body, 256 bytes>

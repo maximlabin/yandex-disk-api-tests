@@ -1,4 +1,0 @@
-PUT https://uploader33bdkoci.disk.yandex.net/upload-target/20261205T182628.416.utd.vn5753xh2qyqhvfp93w44kyz-k33bdkoci.1956781
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

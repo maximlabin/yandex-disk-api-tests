@@ -1,4 +1,0 @@
-PUT https://uploader231ibbnpp.disk.yandex.net/upload-target/20261205T182547.583.utd.akw1k5qpd9mtln69qly2pppux-k231ibbnpp.1919077
-Authorization: OAuth ****
-
-<binary body, 256 bytes>

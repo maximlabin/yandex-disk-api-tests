@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader570alfamp.disk.yandex.net:443/upload-target/20261206T182927.684.utd.9dcpymwcv8zwdce3ts99wy76e-k570alfamp.2239530","templated":false,"operation_id":"284bdea1bf395bfd6d872650d75a8a00125e7c582154737d02ade9a7fd974db7"}

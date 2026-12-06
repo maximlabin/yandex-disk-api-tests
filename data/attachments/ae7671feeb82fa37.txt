@@ -1,0 +1,4 @@
+PUT https://uploader570alfamp.disk.yandex.net/upload-target/20261206T182927.684.utd.9dcpymwcv8zwdce3ts99wy76e-k570alfamp.2239530
+Authorization: OAuth ****
+
+<binary body, 2048 bytes>

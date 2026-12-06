@@ -1,0 +1,4 @@
+PUT https://uploader832achlpl.disk.yandex.net/upload-target/20261206T182851.452.utd.618wmdx7jubg6te0qrej422vh-k832achlpl.2228088
+Authorization: OAuth ****
+
+<binary body, 64 bytes>
