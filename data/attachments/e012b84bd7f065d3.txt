@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader805ngabag.disk.yandex.net:443/upload-target/20261207T215516.150.utd.4z2j7o7jvs9ygodlx7as7ywm1-k805ngabag.59850","templated":false,"operation_id":"f67d68bab6531666a2f535eea55c50c9ac704794b6bd2ac47492b993e03acd32"}

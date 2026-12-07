@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader832achlpl.disk.yandex.net:443/upload-target/20261206T182851.452.utd.618wmdx7jubg6te0qrej422vh-k832achlpl.2228088","templated":false,"operation_id":"9dd75d1a2abb2e377661ce62aa4bc2c207bf429962e10b1ee01fa2a6ff5efb21"}

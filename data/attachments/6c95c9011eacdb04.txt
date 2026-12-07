@@ -1,0 +1,4 @@
+PUT https://uploader66pdbeck.disk.yandex.net/upload-target/20261207T215326.696.utd.9jttecnvkulejmkq5h5je0biw-k66pdbeck.76564
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

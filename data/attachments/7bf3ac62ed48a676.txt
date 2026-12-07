@@ -1,0 +1,4 @@
+PUT https://uploader225giclll.disk.yandex.net/upload-target/20261207T215542.768.utd.4a0cn0x2kjjadjqs2v9lcjdcz-k225giclll.229394
+Authorization: OAuth ****
+
+<binary body, 256 bytes>
