@@ -1,4 +1,0 @@
-PUT https://uploader245hgdflg.disk.yandex.net/upload-target/20261207T215532.803.utd.au368z7r3y39q9qoc76tjajxs-k245hgdflg.103433
-Authorization: OAuth ****
-
-<binary body, 512 bytes>

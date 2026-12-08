@@ -1,4 +1,0 @@
-PUT https://uploader111ikmkab.disk.yandex.net/upload-target/20261207T215424.563.utd.40c5vhk5afgb0yywoxmjuz9e1-k111ikmkab.233521
-Authorization: OAuth ****
-
-<binary body, 128 bytes>
