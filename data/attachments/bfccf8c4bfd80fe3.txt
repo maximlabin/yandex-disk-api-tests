@@ -1,4 +1,0 @@
-PUT https://uploader862nohdfm.disk.yandex.net/upload-target/20261208T205710.860.utd.75qx8do6ueahumr783zeq6j8v-k862nohdfm.482225
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

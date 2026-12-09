@@ -1,4 +1,0 @@
-PUT https://uploader86jpjfme.disk.yandex.net/upload-target/20261208T205950.940.utd.4h1q5ihhx3mnn1p85570k2di1-k86jpjfme.490780
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

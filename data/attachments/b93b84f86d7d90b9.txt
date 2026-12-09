@@ -1,0 +1,4 @@
+PUT https://uploader62micihj.disk.yandex.net/upload-target/20261209T232056.856.utd.4mcbcsncwyofm9eadfsnksf5y-k62micihj.1296200
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

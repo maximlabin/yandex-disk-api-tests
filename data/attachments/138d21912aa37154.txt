@@ -1,4 +1,0 @@
-PUT https://uploader28mfpbpp.disk.yandex.net/upload-target/20261208T205949.132.utd.c9zt0ymlalb7jx2e2m69fp8u9-k28mfpbpp.526545
-Authorization: OAuth ****
-
-<binary body, 512 bytes>

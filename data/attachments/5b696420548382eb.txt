@@ -1,0 +1,4 @@
+PUT https://uploader52kohnde.disk.yandex.net/upload-target/20261209T232123.225.utd.2z1sn8kssceachg7b4czp3pq1-k52kohnde.1020519
+Authorization: OAuth ****
+
+<binary body, 128 bytes>
