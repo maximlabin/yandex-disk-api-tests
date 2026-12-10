@@ -1,0 +1,4 @@
+PUT https://uploader66ifldmg.disk.yandex.net/upload-target/20261211T011721.824.utd.8pm3tho1ejpvdu9h4xs2aw6ly-k66ifldmg.1456833
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>

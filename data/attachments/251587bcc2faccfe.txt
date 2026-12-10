@@ -1,0 +1,4 @@
+PUT https://uploader744nifepm.disk.yandex.net/upload-target/20261211T011706.970.utd.67z6vvcd0uqddhtqc5uwafib0-k744nifepm.1402159
+Authorization: OAuth ****
+
+<binary body, 3000 bytes>

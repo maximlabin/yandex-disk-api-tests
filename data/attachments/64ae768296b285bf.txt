@@ -1,0 +1,4 @@
+PUT https://uploader78boioog.disk.yandex.net/upload-target/20261211T011457.566.utd.baqokmxfrbjun95xmeqdvfa7n-k78boioog.1402437
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

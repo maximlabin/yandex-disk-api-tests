@@ -1,0 +1,4 @@
+PUT https://uploader878hcmapo.disk.yandex.net/upload-target/20261211T011729.572.utd.aj5koaavwgbij31lb5245yf85-k878hcmapo.1375409
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

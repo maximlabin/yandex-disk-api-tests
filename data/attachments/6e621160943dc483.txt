@@ -1,0 +1,4 @@
+PUT https://uploader84knpmeh.disk.yandex.net/upload-target/20261211T011547.486.utd.6kdqx4hsz3g4pj755tltizixp-k84knpmeh.1447492
+Authorization: OAuth ****
+
+<binary body, 64 bytes>
