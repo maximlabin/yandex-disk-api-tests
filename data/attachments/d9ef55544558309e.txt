@@ -1,0 +1,4 @@
+PUT https://uploader496njoelk.disk.yandex.net/upload-target/20261212T020804.677.utd.mez5gj0symx8v4qpt9tvznno-k496njoelk.1815380
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

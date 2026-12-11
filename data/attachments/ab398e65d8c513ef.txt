@@ -1,4 +1,0 @@
-PUT https://uploader77pcpigh.disk.yandex.net/upload-target/20261211T011428.292.utd.d8i4ygh5jk6wm4x4b1reuncyb-k77pcpigh.1377831
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

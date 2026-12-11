@@ -1,0 +1,2 @@
+GET https://cloud-api.yandex.net/v1/disk/operations/82e13e3ba116c8069af7d518b546ef9a09e26db329266a0d57d99ec8e9ff9950
+Authorization: OAuth ****

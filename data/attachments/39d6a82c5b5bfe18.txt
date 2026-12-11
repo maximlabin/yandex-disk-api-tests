@@ -1,0 +1,4 @@
+PUT https://uploader11pjcnbl.disk.yandex.net/upload-target/20261212T020904.417.utd.aa7hc5h8858g931gz6w3t6obg-k11pjcnbl.1863533
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>

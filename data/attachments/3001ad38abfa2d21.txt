@@ -1,0 +1,4 @@
+PUT https://uploader29fnhccp.disk.yandex.net/upload-target/20261212T020710.321.utd.b5ft9vnivccod2lwuucyophhu-k29fnhccp.2303458
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

@@ -1,4 +1,0 @@
-PUT https://uploader42fipgpb.disk.yandex.net/upload-target/20261211T011719.690.utd.de1b0matfvf5r9m3rr98y5v5k-k42fipgpb.1425198
-Authorization: OAuth ****
-
-<binary body, 512 bytes>

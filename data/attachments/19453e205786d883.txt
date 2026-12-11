@@ -1,0 +1,4 @@
+PUT https://uploader989ofddjm.disk.yandex.net/upload-target/20261212T020718.976.utd.5bf4ba3q1gfmq3j1dbcx06432-k989ofddjm.1803660
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

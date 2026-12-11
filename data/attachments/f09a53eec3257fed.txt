@@ -1,4 +1,0 @@
-PUT https://uploader173noinjl.disk.yandex.net/upload-target/20261211T011417.263.utd.bstwtnujczjov4aa9rnefmyud-k173noinjl.1432476
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>
