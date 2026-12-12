@@ -1,0 +1,4 @@
+PUT https://uploader342jhlcpa.disk.yandex.net/upload-target/20261213T005409.862.utd.7d8d8s4pz5ox67cs7ab6vqkvl-k342jhlcpa.2205564
+Authorization: OAuth ****
+
+<binary body, 2048 bytes>

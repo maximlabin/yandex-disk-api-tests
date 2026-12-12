@@ -1,0 +1,4 @@
+PUT https://uploader83gflopi.disk.yandex.net/upload-target/20261213T005227.628.utd.6ipscfpi2ekr6iaeh3l208n2i-k83gflopi.2183759
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

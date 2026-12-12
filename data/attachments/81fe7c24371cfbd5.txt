@@ -1,0 +1,4 @@
+PUT https://uploader93pmgnna.disk.yandex.net/upload-target/20261213T005322.972.utd.72admz5jnyxyme1t8vlhci0rx-k93pmgnna.2171977
+Authorization: OAuth ****
+
+<binary body, 128 bytes>
