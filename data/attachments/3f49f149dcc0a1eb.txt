@@ -1,4 +1,0 @@
-PUT https://uploaderstandalone0194onifgm.disk.yandex.net/upload-target/20261213T005450.083.utd.3lzxbxzjcp9fvhawtb4zk57qo-kstandalone0194onifgm.3150741
-Authorization: OAuth ****
-
-<binary body, 512 bytes>

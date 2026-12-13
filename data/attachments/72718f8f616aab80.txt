@@ -1,4 +1,0 @@
-PUT https://uploader688dgpell.disk.yandex.net/upload-target/20261213T005359.092.utd.k7thky9fq7nsx7kbtswirs7k-k688dgpell.2134420
-Authorization: OAuth ****
-
-<binary body, 128 bytes>
