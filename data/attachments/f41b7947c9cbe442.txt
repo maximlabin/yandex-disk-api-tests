@@ -1,0 +1,4 @@
+PUT https://uploader94ceimbg.disk.yandex.net/upload-target/20261215T040658.649.utd.5gx8fpd4veozpowuaton62wxb-k94ceimbg.2955783
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

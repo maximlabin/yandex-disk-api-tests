@@ -1,0 +1,4 @@
+PUT https://uploader314afmjoe.disk.yandex.net/upload-target/20261215T040819.380.utd.9uv61v1mm64rr8m4a4v2020uw-k314afmjoe.3016279
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

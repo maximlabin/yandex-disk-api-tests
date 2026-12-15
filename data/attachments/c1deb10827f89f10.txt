@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"GET","href":"https://downloader.disk.yandex.ru/disk/86e7dc0a5f121010272ae06fd29f58a3851684e67d0feb38e952d83b64233be1/6b20cb73/dINOV1JtS0-OoP9V3WGiIa7f2oE0c_GXbiekJxK-I09730phnnm8yP6OocO233FoCmH6-XWSwqwl_YGv1PHKzA%3D%3D?uid=1542234555&filename=roundtrip.bin&disposition=attachment&hash=&limit=0&content_type=application%2Foctet-stream&owner_uid=1542234555&fsize=3000&hid=eef2a83d3d12e897eae80ea8c897d0f6&media_type=encoded&tknv=v3&is_direct_zip_experiment=1&etag=a059c805cae2d578a016c7fadc78f294","templated":false}

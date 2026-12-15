@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"path":"disk:/autotests/run_20261213_9_624347/new-folder","type":"dir","name":"new-folder","created":"2026-12-13T21:10:02+00:00","modified":"2026-12-13T21:10:02+00:00","_embedded":{"path":"disk:/autotests/run_20261213_9_624347/new-folder","limit":20,"offset":0,"sort":"","total":0,"items":[]},"resource_id":"1542234555:18072c2a024ae1147263c6a4de3634ecd7b9e207cdff58afa0862f61819f6d8c","revision":1797196202592841,"comment_ids":{"public_resource":"1542234555:18072c2a024ae1147263c6a4de3634ecd7b9e207cdff58afa0862f61819f6d8c","private_resource":"1542234555:18072c2a024ae1147263c6a4de3634ecd7b9e207cdff58afa0862f61819f6d8c"},"exif":{}}

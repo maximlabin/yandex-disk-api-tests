@@ -1,4 +1,0 @@
-PUT https://uploader55aoiapc.disk.yandex.net/upload-target/20261214T001111.775.utd.r1czdzfah93knq3g9je65ht0-k55aoiapc.2538838
-Authorization: OAuth ****
-
-<binary body, 2048 bytes>

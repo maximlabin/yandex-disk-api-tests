@@ -1,4 +1,0 @@
-PUT https://uploader317ghlbph.disk.yandex.net/upload-target/20261214T000936.109.utd.90sxrnppsq2cdauh7b0wt7fiq-k317ghlbph.2504893
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

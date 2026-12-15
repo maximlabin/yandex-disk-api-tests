@@ -1,0 +1,4 @@
+PUT https://uploader65hjopnn.disk.yandex.net/upload-target/20261215T040928.422.utd.7w0f37zxs91e4t8tvqtttzes4-k65hjopnn.3013290
+Authorization: OAuth ****
+
+<binary body, 256 bytes>
