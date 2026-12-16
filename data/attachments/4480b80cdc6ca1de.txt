@@ -1,4 +1,0 @@
-PUT https://uploader383eiholi.disk.yandex.net/upload-target/20261216T050752.830.utd.ckzg3ojw14y82gl3bmxivg21i-k383eiholi.3446434
-Authorization: OAuth ****
-
-<binary body, 4096 bytes>

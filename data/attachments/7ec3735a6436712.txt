@@ -1,0 +1,4 @@
+PUT https://uploader805ngabag.disk.yandex.net/upload-target/20261216T195522.059.utd.aboxlc5m9tbde7yees8dycyos-k805ngabag.3691320
+Authorization: OAuth ****
+
+<binary body, 64 bytes>
