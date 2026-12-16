@@ -1,0 +1,4 @@
+PUT https://uploader462okjcoh.disk.yandex.net/upload-target/20261216T050536.213.utd.18rp9ihsuwslcok0o3e2j8w6t-k462okjcoh.3454038
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>

@@ -1,0 +1,4 @@
+PUT https://uploader48neecee.disk.yandex.net/upload-target/20261216T050809.467.utd.3zg3l4zzh32ce785gjz946990-k48neecee.3426574
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>

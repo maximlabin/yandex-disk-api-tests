@@ -1,0 +1,4 @@
+PUT https://uploader404fapfca.disk.yandex.net/upload-target/20261216T050807.480.utd.9urb4oy46rf0as8r1t70go5o3-k404fapfca.3463473
+Authorization: OAuth ****
+
+<binary body, 512 bytes>

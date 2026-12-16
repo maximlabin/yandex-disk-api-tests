@@ -1,4 +1,0 @@
-PUT https://uploader97pfgape.disk.yandex.net/upload-target/20261215T040623.439.utd.czueluqth0a7uu8yzqxgv95eg-k97pfgape.3016652
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

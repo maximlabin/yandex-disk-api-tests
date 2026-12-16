@@ -1,0 +1,4 @@
+PUT https://uploader41loalcf.disk.yandex.net/upload-target/20261216T050602.705.utd.1puoex5cp9x5vtlynqmvkho1o-k41loalcf.3488500
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

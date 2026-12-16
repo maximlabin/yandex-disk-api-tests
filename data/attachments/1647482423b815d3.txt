@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader97pfgape.disk.yandex.net:443/upload-target/20261215T040623.439.utd.czueluqth0a7uu8yzqxgv95eg-k97pfgape.3016652","templated":false,"operation_id":"65c52f05990c57c3619ebe20f3e9c053a759344a78dda77f3cb7796bb275b854"}
