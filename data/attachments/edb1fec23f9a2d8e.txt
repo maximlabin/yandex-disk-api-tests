@@ -1,4 +1,0 @@
-PUT https://uploader866oglflc.disk.yandex.net/upload-target/20261216T195743.433.utd.3mpcpd1xijz2xwwo1rcn9zm0r-k866oglflc.3695533
-Authorization: OAuth ****
-
-<binary body, 4096 bytes>

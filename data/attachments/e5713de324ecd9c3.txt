@@ -1,4 +1,0 @@
-PUT https://uploader17bofibe.disk.yandex.net/upload-target/20261216T195630.160.utd.3jhqg18arml7z550stvftsfdu-k17bofibe.3760736
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

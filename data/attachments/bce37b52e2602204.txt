@@ -1,4 +1,0 @@
-PUT https://uploader64pnlaog.disk.yandex.net/upload-target/20261216T195718.610.utd.6f67y642jusbdul3fsqpmzen7-k64pnlaog.3755671
-Authorization: OAuth ****
-
-<binary body, 2048 bytes>

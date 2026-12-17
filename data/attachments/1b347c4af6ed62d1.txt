@@ -1,0 +1,4 @@
+PUT https://uploader496hecfmi.disk.yandex.net/upload-target/20261217T154314.565.utd.d5f70d758nq3my5m5x2otrcw2-k496hecfmi.4073899
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

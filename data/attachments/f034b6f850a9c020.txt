@@ -1,0 +1,4 @@
+PUT https://uploader923bmemcd.disk.yandex.net/upload-target/20261217T154417.204.utd.5267v467yxbl4i4zhea83fnt0-k923bmemcd.4023997
+Authorization: OAuth ****
+
+<binary body, 4096 bytes>

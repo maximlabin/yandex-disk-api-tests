@@ -1,4 +1,0 @@
-PUT https://uploader438edkljg.disk.yandex.net/upload-target/20261216T195813.360.utd.1zi8vop2y6f2oemlvqv2zwxm6-k438edkljg.3784852
-Authorization: OAuth ****
-
-<binary body, 256 bytes>

@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader17bofibe.disk.yandex.net:443/upload-target/20261216T195630.160.utd.3jhqg18arml7z550stvftsfdu-k17bofibe.3760736","templated":false,"operation_id":"dd56bf82450bfd6015010e1719b3a29fc075dd7c3b6f4eabc44bf3a31cc7bfb2"}

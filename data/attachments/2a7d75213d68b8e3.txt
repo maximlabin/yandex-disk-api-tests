@@ -1,4 +1,0 @@
-PUT https://uploader460obldml.disk.yandex.net/upload-target/20261216T195511.582.utd.l64lq12w1oy2uuqj9unb2lzv-k460obldml.3773484
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>
