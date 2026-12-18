@@ -1,4 +1,0 @@
-PUT https://uploader134ebggfi.disk.yandex.net/upload-target/20261217T154326.019.utd.8lgepy30hofm2f22pa6jjwmpu-k134ebggfi.4083620
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

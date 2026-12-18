@@ -1,0 +1,4 @@
+PUT https://uploader503akngck.disk.yandex.net/upload-target/20261218T152059.744.utd.dsekbvs9ibp1m2byx37lf474d-k503akngck.4509088
+Authorization: OAuth ****
+
+<binary body, 4096 bytes>

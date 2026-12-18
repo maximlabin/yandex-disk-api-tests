@@ -1,0 +1,4 @@
+PUT https://uploader972plogeo.disk.yandex.net/upload-target/20261218T152116.196.utd.2puglf3jr4nffnearaxbtuve8-k972plogeo.4444571
+Authorization: OAuth ****
+
+<binary body, 512 bytes>

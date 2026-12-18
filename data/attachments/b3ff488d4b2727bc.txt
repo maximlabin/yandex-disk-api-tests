@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader972plogeo.disk.yandex.net:443/upload-target/20261218T152116.196.utd.2puglf3jr4nffnearaxbtuve8-k972plogeo.4444571","templated":false,"operation_id":"fc8325ac48fedb45082b3bbd48bbd36292807e874842394259934b7e1acc4513"}

@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader80cphpoa.disk.yandex.net:443/upload-target/20261218T151914.264.utd.d22en2wzlq41umcza990uxjlw-k80cphpoa.4488356","templated":false,"operation_id":"085fb5ef9a0643f986457e285fb4d77d3e2b33cf66f728afcd12c4ed77459920"}
