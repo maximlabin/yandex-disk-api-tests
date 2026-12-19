@@ -1,4 +1,0 @@
-PUT https://uploader905chlbdc.disk.yandex.net/upload-target/20261218T152033.215.utd.ac485yadbxu4hgrr9k8exe94b-k905chlbdc.4454351
-Authorization: OAuth ****
-
-<binary body, 2048 bytes>

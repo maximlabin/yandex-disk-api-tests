@@ -1,4 +1,0 @@
-PUT https://uploader44aakhod.disk.yandex.net/upload-target/20261218T152011.605.utd.4ljdsqrwwv9pxiy74a3xraal8-k44aakhod.4503167
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

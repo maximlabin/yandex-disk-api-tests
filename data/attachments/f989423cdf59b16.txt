@@ -1,4 +1,0 @@
-PUT https://uploader73ihelmk.disk.yandex.net/upload-target/20261218T151906.235.utd.75jv7qs9eloxtje5j7loxkmrz-k73ihelmk.4507324
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

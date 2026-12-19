@@ -1,4 +1,0 @@
-PUT https://uploader59aomkie.disk.yandex.net/upload-target/20261218T152125.611.utd.bgmphz3y10227gqhxcajwdbfe-k59aomkie.831562
-Authorization: OAuth ****
-
-<binary body, 256 bytes>

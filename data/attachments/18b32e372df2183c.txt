@@ -1,4 +1,0 @@
-PUT https://uploader37iekdpf.disk.yandex.net/upload-target/20261218T151848.194.utd.ewdwzly9k5h3jzg0ut48eox69-k37iekdpf.4488537
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

@@ -1,4 +1,0 @@
-PUT https://uploader80cphpoa.disk.yandex.net/upload-target/20261218T151914.264.utd.d22en2wzlq41umcza990uxjlw-k80cphpoa.4488356
-Authorization: OAuth ****
-
-<binary body, 256 bytes>
