@@ -1,4 +1,0 @@
-PUT https://uploader99cgehaa.disk.yandex.net/upload-target/20261219T144412.730.utd.3rxllp0y7b026r5gvj3shyonu-k99cgehaa.4814782
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

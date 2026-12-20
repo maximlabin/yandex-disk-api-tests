@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader489gmfiil.disk.yandex.net:443/upload-target/20261219T144605.410.utd.b8ib5v9b7a7yarukl30tqu2rn-k489gmfiil.2618429","templated":false,"operation_id":"0f08533c7b25484b3a99f1ebf414a8060cf7d72af7865b93eeaf6a659739b751"}

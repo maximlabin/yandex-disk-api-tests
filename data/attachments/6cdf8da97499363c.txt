@@ -1,4 +1,0 @@
-PUT https://uploader770bgcaba.disk.yandex.net/upload-target/20261219T144533.269.utd.dbhzgew9rgnqor16pbq7r74bt-k770bgcaba.4823728
-Authorization: OAuth ****
-
-<binary body, 2048 bytes>

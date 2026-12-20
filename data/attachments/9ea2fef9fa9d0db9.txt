@@ -1,4 +1,0 @@
-PUT https://uploader692jnkman.disk.yandex.net/upload-target/20261219T144506.158.utd.3llo7yvx78shjfd1v134aipk7-k692jnkman.4846326
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

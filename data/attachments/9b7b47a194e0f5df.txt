@@ -1,0 +1,4 @@
+PUT https://uploader90epdafi.disk.yandex.net/upload-target/20261220T145325.224.utd.6tbnoe7bpwtkuonrjbhbq5u1x-k90epdafi.5163355
+Authorization: OAuth ****
+
+<binary body, 128 bytes>
