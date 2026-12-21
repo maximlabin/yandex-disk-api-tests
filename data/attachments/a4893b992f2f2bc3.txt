@@ -1,4 +1,0 @@
-PUT https://uploader42khdmpe.disk.yandex.net/upload-target/20261220T145307.312.utd.82p8z2f5qb8l4ossc2sac1ykp-k42khdmpe.814816
-Authorization: OAuth ****
-
-<binary body, 128 bytes>

@@ -1,4 +1,0 @@
-PUT https://uploader83mfjopa.disk.yandex.net/upload-target/20261220T145416.728.utd.62pcbyleb1y4suhufjyb2t4h1-k83mfjopa.5167862
-Authorization: OAuth ****
-
-<binary body, 256 bytes>

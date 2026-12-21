@@ -1,4 +1,0 @@
-PUT https://uploader18clgehb.disk.yandex.net/upload-target/20261220T145214.223.utd.54im6yxo37l9qspy2hjv2waet-k18clgehb.5228380
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

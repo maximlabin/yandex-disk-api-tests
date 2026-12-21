@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader90epdafi.disk.yandex.net:443/upload-target/20261220T145325.224.utd.6tbnoe7bpwtkuonrjbhbq5u1x-k90epdafi.5163355","templated":false,"operation_id":"cec4e98c1b22029d7badf75cbb7fef57675ac91312f0a2710488029e6d6a925c"}

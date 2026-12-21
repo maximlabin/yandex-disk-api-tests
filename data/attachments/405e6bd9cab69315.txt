@@ -1,0 +1,4 @@
+PUT https://uploader79fdegne.disk.yandex.net/upload-target/20261221T174356.578.utd.5vlqr9me1m5ouwx7sdq9a2vl1-k79fdegne.5701739
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

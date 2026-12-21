@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader82moolgl.disk.yandex.net:443/upload-target/20261221T174534.272.utd.q2rtehzkidlk0kf90fn4k74m-k82moolgl.5654286","templated":false,"operation_id":"3ee8eccd81c5ccb2cc3157a9e13a877eeafae591fa98655044b0841196f38fa9"}

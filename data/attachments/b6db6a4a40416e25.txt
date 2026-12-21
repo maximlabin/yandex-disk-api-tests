@@ -1,0 +1,4 @@
+PUT https://uploader770bgcaba.disk.yandex.net/upload-target/20261221T174515.304.utd.32nj41dive8gp68pmzgeyvdoc-k770bgcaba.5688636
+Authorization: OAuth ****
+
+<binary body, 4096 bytes>

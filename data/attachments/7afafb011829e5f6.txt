@@ -1,4 +1,0 @@
-PUT https://uploader456kpmgme.disk.yandex.net/upload-target/20261220T145156.300.utd.jxs5dzlh5mwaorhgr6t7a1rt-k456kpmgme.5227613
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

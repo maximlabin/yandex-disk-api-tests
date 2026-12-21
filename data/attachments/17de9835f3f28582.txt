@@ -1,4 +1,0 @@
-PUT https://uploader34ionccm.disk.yandex.net/upload-target/20261220T145220.617.utd.b2rdlvbt0gf3m035kso26b06c-k34ionccm.5227365
-Authorization: OAuth ****
-
-<binary body, 256 bytes>
