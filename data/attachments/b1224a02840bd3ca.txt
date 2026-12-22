@@ -1,0 +1,4 @@
+PUT https://uploader868olmbac.disk.yandex.net/upload-target/20261222T164738.347.utd.4r0kcsosqopucw6ti6tcmuhpx-k868olmbac.6129202
+Authorization: OAuth ****
+
+<binary body, 4096 bytes>

@@ -1,0 +1,4 @@
+PUT https://uploader27kfopnl.disk.yandex.net/upload-target/20261222T164617.229.utd.ejz7kbyzh6cop6dj5jgqqu2kf-k27kfopnl.6139395
+Authorization: OAuth ****
+
+<binary body, 128 bytes>
