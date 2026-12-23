@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader333ljeelm.disk.yandex.net:443/upload-target/20261223T162818.853.utd.3pn3zywp9lzdalu5yurwaih6h-k333ljeelm.6550597","templated":false,"operation_id":"3af7ca30f8b5af5cfeba236838a5c5631b4d88aee9bb02e927b6988f52ac99ec"}

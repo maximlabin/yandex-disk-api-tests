@@ -1,0 +1,4 @@
+PUT https://uploader57kopjpo.disk.yandex.net/upload-target/20261223T162659.694.utd.dk526stuh6z6giea7yul2qp18-k57kopjpo.6525514
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

@@ -1,4 +1,0 @@
-PUT https://uploader628kmeddl.disk.yandex.net/upload-target/20261222T164534.737.utd.9pagriblbfy7r75qj8wkeuqds-k628kmeddl.6118576
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

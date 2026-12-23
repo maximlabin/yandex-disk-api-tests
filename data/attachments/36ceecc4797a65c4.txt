@@ -1,0 +1,2 @@
+GET https://downloader.disk.yandex.ru/disk/31196a2f39cb011817d096d669fed4c2e8e101387bb4a939455abc8d77c2465b/6b2c04d6/dINOV1JtS0-OoP9V3WGiIRhWhNEfH4zJD_5gGKO-G9vg4SjLbhQggXmEIrGoJHkRp24p-Psn_49SDrTz3RgSTQ%3D%3D?uid=1542234555&filename=roundtrip.bin&disposition=attachment&hash=&limit=0&content_type=application%2Foctet-stream&owner_uid=1542234555&fsize=3000&hid=4cf3b2659d3e5dc6d6ef7d3156d0e304&media_type=encoded&tknv=v3&is_direct_zip_experiment=1&etag=23bb683cb46cf008a80d86b8dba7979f
+Authorization: OAuth ****

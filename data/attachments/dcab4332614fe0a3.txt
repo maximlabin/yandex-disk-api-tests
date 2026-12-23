@@ -1,0 +1,4 @@
+PUT https://uploader520ogceop.disk.yandex.net/upload-target/20261223T162852.930.utd.8fp6ou0d9hxgw1897esrord83-k520ogceop.6550324
+Authorization: OAuth ****
+
+<binary body, 3000 bytes>
