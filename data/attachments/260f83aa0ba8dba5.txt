@@ -1,0 +1,4 @@
+PUT https://uploader580ldbfoc.disk.yandex.net/upload-target/20261224T163418.736.utd.8u3bupf4mfk3kvvr4v63uuki7-k580ldbfoc.6998964
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

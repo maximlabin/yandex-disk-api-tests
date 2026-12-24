@@ -1,0 +1,4 @@
+PUT https://uploader478iechjm.disk.yandex.net/upload-target/20261224T163318.201.utd.1cat8d8io0lx5ap1tjsbz64ha-k478iechjm.7052646
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader34ionccm.disk.yandex.net:443/upload-target/20261223T162739.047.utd.2uoowqha5wsark6v9edk07kbn-k34ionccm.6579287","templated":false,"operation_id":"1a0c2b1cfdd6520590f1574b7c47956bc609d30da8bfeb63ae7bdd88b32a1aab"}

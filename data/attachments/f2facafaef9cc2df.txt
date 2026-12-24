@@ -1,4 +1,0 @@
-PUT https://uploader127mfabad.disk.yandex.net/upload-target/20261223T162904.068.utd.c5jxganl7x44d8hwuhm6lydv4-k127mfabad.6588045
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>
