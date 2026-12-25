@@ -1,0 +1,4 @@
+PUT https://uploader82moolgl.disk.yandex.net/upload-target/20261225T162555.795.utd.eu1ta4picrf3fed6w4kfa5d5f-k82moolgl.7406806
+Authorization: OAuth ****
+
+<binary body, 4096 bytes>

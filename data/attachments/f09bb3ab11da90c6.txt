@@ -1,0 +1,4 @@
+PUT https://uploader417docnoh.disk.yandex.net/upload-target/20261225T162620.230.utd.xao4r9l6rgcxn55p3hbanr7y-k417docnoh.6046927
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

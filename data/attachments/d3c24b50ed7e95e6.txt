@@ -1,4 +1,0 @@
-PUT https://uploader820chmlpe.disk.yandex.net/upload-target/20261224T163529.853.utd.b4el65inbg8gu3vag2zl6bx8n-k820chmlpe.6981737
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

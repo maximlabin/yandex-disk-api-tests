@@ -1,0 +1,4 @@
+PUT https://uploader201hecinl.disk.yandex.net/upload-target/20261225T162427.329.utd.c0a677wlwacatsdm2v2cqlaai-k201hecinl.1090312
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

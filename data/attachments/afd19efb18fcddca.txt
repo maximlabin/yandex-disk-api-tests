@@ -1,0 +1,4 @@
+PUT https://uploader68kklaii.disk.yandex.net/upload-target/20261225T162515.240.utd.6r7nvfi9eok0h405jsko41v20-k68kklaii.7435544
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

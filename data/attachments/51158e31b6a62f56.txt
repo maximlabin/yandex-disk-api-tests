@@ -1,0 +1,4 @@
+PUT https://uploader772ngeaok.disk.yandex.net/upload-target/20261225T162421.210.utd.dk33il0d0g9s9wko1mzmqmjys-k772ngeaok.7464844
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

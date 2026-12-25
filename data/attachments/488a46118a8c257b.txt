@@ -1,4 +1,0 @@
-PUT https://uploader105ebadio.disk.yandex.net/upload-target/20261224T163517.647.utd.vt14tksmifpdzx6jwcdixm0d-k105ebadio.7027484
-Authorization: OAuth ****
-
-<binary body, 3000 bytes>
