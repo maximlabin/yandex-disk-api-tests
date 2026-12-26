@@ -1,0 +1,4 @@
+PUT https://uploader71imhkag.disk.yandex.net/upload-target/20261226T154404.677.utd.2q49e8ycg5iuczdecpvgi5vwr-k71imhkag.7864409
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

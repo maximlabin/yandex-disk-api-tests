@@ -1,0 +1,4 @@
+PUT https://uploader746mkdfii.disk.yandex.net/upload-target/20261226T154347.571.utd.cqqwfubkj8m8tj9kui26pfe2m-k746mkdfii.7816304
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

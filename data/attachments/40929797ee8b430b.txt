@@ -1,0 +1,4 @@
+PUT https://uploader10faahjk.disk.yandex.net/upload-target/20261226T154454.179.utd.c6es7d52629ktcttxeirf2wc1-k10faahjk.9081246
+Authorization: OAuth ****
+
+<binary body, 512 bytes>

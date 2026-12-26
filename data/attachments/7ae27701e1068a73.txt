@@ -1,0 +1,4 @@
+PUT https://uploader17gamlch.disk.yandex.net/upload-target/20261226T154445.587.utd.1xafkc16k2jmrvov95v2q5sza-k17gamlch.7871952
+Authorization: OAuth ****
+
+<binary body, 3000 bytes>

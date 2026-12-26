@@ -1,0 +1,4 @@
+PUT https://uploader112kiiidp.disk.yandex.net/upload-target/20261226T154330.928.utd.bkrffk0pe7m4w0jh999wp1hjw-k112kiiidp.7836817
+Authorization: OAuth ****
+
+<binary body, 128 bytes>
