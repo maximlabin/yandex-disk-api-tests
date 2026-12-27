@@ -1,0 +1,4 @@
+PUT https://uploader753iekjmf.disk.yandex.net/upload-target/20261227T155504.363.utd.an2p43qcm1y18e91skhq9qj1e-k753iekjmf.8185494
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

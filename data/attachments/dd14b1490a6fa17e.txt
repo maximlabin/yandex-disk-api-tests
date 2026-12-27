@@ -1,0 +1,4 @@
+PUT https://uploader60cilflp.disk.yandex.net/upload-target/20261227T155606.428.utd.2heepl8oc1seshme62nse9u76-k60cilflp.8239982
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

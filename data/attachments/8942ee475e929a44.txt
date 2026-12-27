@@ -1,0 +1,4 @@
+PUT https://uploader31opellh.disk.yandex.net/upload-target/20261227T155617.213.utd.3nzqbpjkxtls2kdadokfzgx1-k31opellh.8224913
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

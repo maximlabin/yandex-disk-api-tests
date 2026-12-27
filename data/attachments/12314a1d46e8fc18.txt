@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader17gamlch.disk.yandex.net:443/upload-target/20261226T154445.587.utd.1xafkc16k2jmrvov95v2q5sza-k17gamlch.7871952","templated":false,"operation_id":"ebbd2c300e57ee26f365bf5404d8210ffe4d76ca1b091356db0fb766463d92e4"}
