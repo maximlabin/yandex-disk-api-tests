@@ -1,0 +1,4 @@
+PUT https://uploader175dlgfcp.disk.yandex.net/upload-target/20261229T174705.853.utd.5m0g77b2dtfk9iq3i2vapmhi9-k175dlgfcp.1513919
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

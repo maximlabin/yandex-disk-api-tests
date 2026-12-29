@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader85njefpp.disk.yandex.net:443/upload-target/20261228T190103.073.utd.e1mak4tjzil509gs9xtppj2ik-k85njefpp.8756276","templated":false,"operation_id":"0d417bc25514f13f1ae1962bb4c25456e168dff463b882ff64632222fbde773b"}

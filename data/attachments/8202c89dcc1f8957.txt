@@ -1,0 +1,4 @@
+PUT https://uploader975mdoepe.disk.yandex.net/upload-target/20261229T174930.562.utd.3ym5vcbfoy9pa1p1h4hjqckv7-k975mdoepe.4239099
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>
