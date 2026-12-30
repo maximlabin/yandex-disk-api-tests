@@ -1,0 +1,4 @@
+PUT https://uploader92ppickb.disk.yandex.net/upload-target/20261230T165535.393.utd.a93er6887zmlzz2hpvtufrne5-k92ppickb.9556039
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

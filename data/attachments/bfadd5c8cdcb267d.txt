@@ -1,0 +1,4 @@
+PUT https://uploader16cmleoi.disk.yandex.net/upload-target/20261230T165646.849.utd.jjsixc60iy9dx3yo19eh2j6w-k16cmleoi.4124001
+Authorization: OAuth ****
+
+<binary body, 2048 bytes>

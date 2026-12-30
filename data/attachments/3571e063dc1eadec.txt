@@ -1,0 +1,4 @@
+PUT https://uploader32bbebcn.disk.yandex.net/upload-target/20261230T165627.222.utd.2xq0t0k0rgw0mnei8j5u5vlca-k32bbebcn.9606112
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

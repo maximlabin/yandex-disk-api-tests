@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader78boioog.disk.yandex.net:443/upload-target/20261229T174811.026.utd.bo7qdyhurd3d1zwus3u7vxa4v-k78boioog.9184833","templated":false,"operation_id":"7c1600cfa63a1aa70b13504a9d1e84b4c6a1e7b8f70e9fb6027839cb6be150f2"}

@@ -1,0 +1,4 @@
+PUT https://uploader30afapgn.disk.yandex.net/upload-target/20261230T165601.982.utd.axvozohve0xxyj1wd9dgg7fpf-k30afapgn.9582758
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

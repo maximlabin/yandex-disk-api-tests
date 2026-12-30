@@ -1,0 +1,4 @@
+PUT https://uploader19damdkn.disk.yandex.net/upload-target/20261230T165500.982.utd.b8mx0od8f8fzzijudwj10fvrz-k19damdkn.9553470
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>

@@ -1,0 +1,4 @@
+PUT https://uploader26mgnlfg.disk.yandex.net/upload-target/20261230T165738.163.utd.az08stzcecsr0iih6439phsak-k26mgnlfg.9587534
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

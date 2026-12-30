@@ -1,4 +1,0 @@
-PUT https://uploader160jdpepi.disk.yandex.net/upload-target/20261229T174802.355.utd.ahbgsjf9za022nm5t4zdzw1lc-k160jdpepi.3408105
-Authorization: OAuth ****
-
-<binary body, 128 bytes>
