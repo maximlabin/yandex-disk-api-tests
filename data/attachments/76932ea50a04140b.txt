@@ -1,3 +1,0 @@
-HTTP 409 CONFLICT
-
-{"error":"DiskPathPointsToExistentDirectoryError","description":"Specified path \"disk:/autotests/run_20261230_10_359220/dup\" points to existent directory.","message":"По указанному пути \"disk:/autotests/run_20261230_10_359220/dup\" уже существует папка с таким именем."}

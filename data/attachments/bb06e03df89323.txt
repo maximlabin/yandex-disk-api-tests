@@ -1,0 +1,4 @@
+PUT https://uploader325iggnkn.disk.yandex.net/upload-target/20261231T171126.754.utd.b1qgbqde9qqp097rujqe5o4kt-k325iggnkn.9945546
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

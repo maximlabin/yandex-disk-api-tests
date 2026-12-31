@@ -1,4 +1,0 @@
-PUT https://uploader58popccc.disk.yandex.net/upload-target/20261230T165712.759.utd.evc5fqafxttf3ua917869f851-k58popccc.9609453
-Authorization: OAuth ****
-
-<binary body, 4096 bytes>

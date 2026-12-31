@@ -1,4 +1,0 @@
-PUT https://uploader446hobeaa.disk.yandex.net/upload-target/20261230T165730.689.utd.4si2vkvunr6gtfcz266rtpjz6-k446hobeaa.9636230
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

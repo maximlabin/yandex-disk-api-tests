@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader15maklig.disk.yandex.net:443/upload-target/20261230T165529.176.utd.af02d69dk73zgrpkzzb1lh3wm-k15maklig.9566864","templated":false,"operation_id":"1cecb5ce5313a8c5e521bcbcd067927122b3bcf26598a7f851509ca486faafeb"}

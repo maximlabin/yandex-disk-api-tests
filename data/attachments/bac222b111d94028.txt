@@ -1,4 +1,0 @@
-PUT https://uploader77laddkl.disk.yandex.net/upload-target/20261230T165729.048.utd.4ns8pwygqm4dfe7xlizmyzz0h-k77laddkl.9603995
-Authorization: OAuth ****
-
-<binary body, 512 bytes>

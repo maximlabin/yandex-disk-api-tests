@@ -1,4 +1,0 @@
-PUT https://uploader489gmfiil.disk.yandex.net/upload-target/20261230T165720.354.utd.dhvjev4y5dnz4yzidzyix7mr5-k489gmfiil.7372584
-Authorization: OAuth ****
-
-<binary body, 3000 bytes>
