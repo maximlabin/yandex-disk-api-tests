@@ -1,4 +1,0 @@
-PUT https://uploader38eallea.disk.yandex.net/upload-target/20261231T170855.085.utd.aku9zw091al6xulzycqvy9mwr-k38eallea.9930311
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

@@ -1,4 +1,0 @@
-PUT https://uploader455akdond.disk.yandex.net/upload-target/20261231T170923.038.utd.90dz4v7s3ixeovqmmu2fqxdbj-k455akdond.9929872
-Authorization: OAuth ****
-
-<binary body, 64 bytes>

@@ -1,0 +1,4 @@
+PUT https://uploader35dnjppa.disk.yandex.net/upload-target/20270101T174810.572.utd.e78vc8s6m0fdwnmsbb9b5ovlg-k35dnjppa.10360702
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>

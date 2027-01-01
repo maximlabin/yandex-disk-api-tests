@@ -1,0 +1,4 @@
+PUT https://uploader32dkigjg.disk.yandex.net/upload-target/20270101T174551.194.utd.f2aql27xeyno95344m6qj571w-k32dkigjg.10298132
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

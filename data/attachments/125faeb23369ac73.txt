@@ -1,0 +1,3 @@
+HTTP 200 OK
+
+{"method":"PUT","href":"https://uploader70bojgln.disk.yandex.net:443/upload-target/20270101T174757.589.utd.eaiw8dd9tfocb9gow1nepqwaf-k70bojgln.10315451","templated":false,"operation_id":"6f0d9fa1d91d314322e22233cd5ce6c5121b63ade378d2160698fdb2ea4cfa82"}

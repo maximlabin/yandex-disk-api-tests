@@ -1,4 +1,0 @@
-PUT https://uploader62hfigke.disk.yandex.net/upload-target/20261231T171119.506.utd.7x972xs8d4ma9uo2y0v44jx18-k62hfigke.9941417
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

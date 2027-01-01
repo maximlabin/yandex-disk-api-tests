@@ -1,3 +1,0 @@
-HTTP 200 OK
-
-{"method":"PUT","href":"https://uploader31lpjabo.disk.yandex.net:443/upload-target/20261231T170930.900.utd.eemmk37x8g6cxuk2vy6hjll3u-k31lpjabo.9969211","templated":false,"operation_id":"74869471ba4b28db8812c210e0ca8add7414c149032689022db93b212f27ba35"}
