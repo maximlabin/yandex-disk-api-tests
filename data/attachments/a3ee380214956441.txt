@@ -1,0 +1,4 @@
+PUT https://uploader865hejphp.disk.yandex.net/upload-target/20270102T161912.304.utd.bqbml3a6ke50ycu9ttsc0su6p-k865hejphp.10543835
+Authorization: OAuth ****
+
+<binary body, 64 bytes>

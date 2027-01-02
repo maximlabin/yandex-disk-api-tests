@@ -1,0 +1,4 @@
+PUT https://uploader81koelcn.disk.yandex.net/upload-target/20270102T162147.009.utd.6p8fjp8yue8onjikogebq9rfu-k81koelcn.10580087
+Authorization: OAuth ****
+
+<binary body, 256 bytes>

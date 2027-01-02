@@ -1,4 +1,0 @@
-PUT https://uploader21lpoolj.disk.yandex.net/upload-target/20270101T174820.122.utd.tab1c7ag87r0tgwmg3ai7hsx-k21lpoolj.10317747
-Authorization: OAuth ****
-
-<binary body, 256 bytes>

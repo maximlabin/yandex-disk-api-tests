@@ -1,4 +1,0 @@
-PUT https://uploader447ipliho.disk.yandex.net/upload-target/20270101T174521.663.utd.1omhibpnhoyf9z5wmgbttrpcd-k447ipliho.10310913
-Authorization: OAuth ****
-
-<binary body, 1024 bytes>

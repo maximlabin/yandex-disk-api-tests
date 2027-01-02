@@ -1,0 +1,4 @@
+PUT https://uploader36lcgkna.disk.yandex.net/upload-target/20270102T162031.902.utd.ant4zxt479vmsfsivw7mhuv2i-k36lcgkna.10638390
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

@@ -1,0 +1,4 @@
+PUT https://uploader14hopefj.disk.yandex.net/upload-target/20270102T162135.682.utd.9rqbp9wzwjc2ffa6frhlmd0si-k14hopefj.10603690
+Authorization: OAuth ****
+
+<binary body, 512 bytes>

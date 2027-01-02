@@ -1,4 +1,0 @@
-PUT https://uploader70bojgln.disk.yandex.net/upload-target/20270101T174757.589.utd.eaiw8dd9tfocb9gow1nepqwaf-k70bojgln.10315451
-Authorization: OAuth ****
-
-<binary body, 3000 bytes>

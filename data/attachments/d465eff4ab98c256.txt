@@ -1,0 +1,4 @@
+PUT https://uploader167hahdbc.disk.yandex.net/upload-target/20270102T162042.106.utd.3vahc22qen5ibkka59pkjtchd-k167hahdbc.10647531
+Authorization: OAuth ****
+
+<binary body, 128 bytes>

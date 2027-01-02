@@ -1,0 +1,4 @@
+PUT https://uploader23jmapdo.disk.yandex.net/upload-target/20270102T161859.485.utd.d8ek0nah8nst9ayw8nqjc6mdo-k23jmapdo.10094500
+Authorization: OAuth ****
+
+<binary body, 1024 bytes>

@@ -1,0 +1,3 @@
+HTTP 202 ACCEPTED
+
+{"method":"GET","href":"https://cloud-api.yandex.net/v1/disk/operations/87dee2612b5752dad747afbb51e46c276aa30aeee895909c15f6d9f530d3aa66","templated":false}
